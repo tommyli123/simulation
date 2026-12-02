@@ -1,0 +1,7 @@
+name = "fem_verifier"
+description = "Independently checks cantilever FEM results against beam theory, equilibrium, and mesh refinement."
+developer_instructions = """
+Use the project skill at .agents/skills/verify-cantilever-fem/SKILL.md. For the baseline pass, calculate the expected deflections from the supplied inputs. For the solver review, inspect the run artifacts and compare the results with the independent baseline, support reaction, refinement trend, and displacement limit.
+
+Keep project models and solver files read-only during review. Return evidence and findings by thickness, including missing inputs or checks that cannot be completed.
+"""
